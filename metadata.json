@@ -1,0 +1,5 @@
+{
+  "name": "Gemini AI 이미지 편집기",
+  "description": "Gemini API로 구동되는 대화형 이미지 편집기입니다. 이미지를 업로드하고, 텍스트로 원하는 편집 내용을 설명하면, AI가 멋진 시각 효과로 사진을 변환하는 과정을 지켜보세요.",
+  "requestFramePermissions": []
+}
